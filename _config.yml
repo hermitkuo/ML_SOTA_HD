@@ -1,0 +1,31 @@
+# GitHub Pages 設定檔案
+title: "透析相關機器學習文獻分析"
+description: "整理21篇透析領域機器學習應用的研究文獻"
+url: ""
+baseurl: ""
+
+# 網站設定
+lang: zh-TW
+timezone: Asia/Taipei
+
+# Jekyll 設定
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+# 外掛程式
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+
+# 包含和排除檔案
+include:
+  - README.md
+
+exclude:
+  - .gitignore
+  - .DS_Store
+
+# 安全設定
+safe: true
+incremental: false

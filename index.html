@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>透析相關機器學習文獻分析</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>透析相關機器學習文獻分析</h1>
+        <p>本網站整理了21篇透析領域機器學習應用的研究文獻</p>
+    </header>
+
+    <div class="app-container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h3>文獻導航</h3>
+                <button class="sidebar-toggle" onclick="toggleSidebar()">
+                    <span class="toggle-icon">‹</span>
+                </button>
+            </div>
+
+            <div class="nav-container">
+                <button class="nav-button" id="nav-overview" onclick="showPage('overview')">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-text">總覽</span>
+                </button>
+
+                <div class="literature-nav">
+                    <button class="nav-button dropdown-toggle" onclick="toggleDropdown()">
+                        <span class="nav-icon">📚</span>
+                        <span class="nav-text">文獻分析</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </button>
+                    <div class="dropdown-menu" id="literature-dropdown">
+                        <button onclick="showPage('literature-1')">文獻1：透析中低血壓預測</button>
+                        <button onclick="showPage('literature-2')">文獻2：血液透析患者早期死亡率預測</button>
+                        <button onclick="showPage('literature-3')">文獻3：動靜脈瘻管狹窄預測</button>
+                        <button onclick="showPage('literature-4')">文獻4：血紅蛋白軌跡預測</button>
+                        <button onclick="showPage('literature-5')">文獻5：透析充分性預測</button>
+                        <button onclick="showPage('literature-6')">文獻6：乾體重變化預測</button>
+                        <button onclick="showPage('literature-7')">文獻7：透析後血壓預測</button>
+                        <button onclick="showPage('literature-8')">文獻8：血液透析濾過對流量預測</button>
+                        <button onclick="showPage('literature-9')">文獻9：精準透析綜述</button>
+                        <button onclick="showPage('literature-10')">文獻10：透析中低血壓系統性回顧</button>
+                        <button onclick="showPage('literature-11')">文獻11：高血鉀無創監測</button>
+                        <button onclick="showPage('literature-12')">文獻12：透析充分性預測（重複）</button>
+                        <button onclick="showPage('literature-13')">文獻13：血管通路狹窄預測</button>
+                        <button onclick="showPage('literature-14')">文獻14：血流感染預測</button>
+                        <button onclick="showPage('literature-15')">文獻15：30日再入院風險預測</button>
+                        <button onclick="showPage('literature-16')">文獻16：iPTH水平預測</button>
+                        <button onclick="showPage('literature-17')">文獻17：透析中低血壓預測因子</button>
+                        <button onclick="showPage('literature-18')">文獻18：死亡率風險預測</button>
+                    </div>
+                </div>
+
+                <button class="nav-button" onclick="showPage('summary')">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-text">進度總結</span>
+                </button>
+
+                <button class="nav-button" onclick="showPage('links')">
+                    <span class="nav-icon">🔗</span>
+                    <span class="nav-text">文獻連結</span>
+                </button>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <div id="page-content">
+                <div class="loading">載入中...</div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 透析相關機器學習文獻分析 | 適用於 GitHub Pages 部署</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
